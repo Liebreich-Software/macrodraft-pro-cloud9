@@ -1,7 +1,16 @@
 # MacroDraft Pro — Cloud9 LoL Macro Scouting & Fearless Draft Copilot
 
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
+[![TypeScript ES2022](https://img.shields.io/badge/TypeScript-ES2022_Zero_Browser_Deps-3178C6.svg)](tsconfig.json)
+[![Java 21 + Gradle 9.2.1](https://img.shields.io/badge/Companion_CLI-Java_21_%2B_Gradle_9.2.1-02303A.svg)](companion-cli/)
+[![Tests](https://img.shields.io/badge/Tests-56_TS_%2B_5_JUnit_5_PASS-22c55e.svg)](#run-full-verification-suite)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-0ea5e9.svg)](https://liebreich-software.github.io/macrodraft-pro-cloud9/)
+
 > **Built for the Cloud9 × JetBrains: Sky's The Limit Hackathon 2026**
 > Category 2: *League of Legends — Macro Scouting & Draft Management System* (+ Bonus: *Best AI-Powered Workflow Story*)
+>
+> **Live Interactive War Room (Zero API Keys):** https://liebreich-software.github.io/macrodraft-pro-cloud9/
+> **Demo Video (`02:35`, `< 3:00` limit):** `[INSERT PUBLIC YOUTUBE URL — 1080p Demo Master Ready]`
 
 **MacroDraft Pro** replaces fragmented scrim spreadsheets and manual post-game PDFs with a **zero-latency (`< 15 ms`), 100% deterministic League of Legends coaching war room** engineered for **2025/2026 Hard Fearless Draft Bo3/Bo5 series** and **official GRID Esports Series State data**.
 
@@ -37,6 +46,36 @@ Judges and coaches can run the entire platform **locally in any browser with zer
 
 ### 5. JetBrains / Gradle 9.2.1 Companion CLI (`companion-cli/`)
 - Java 21 + Gradle 9.2.1 pre-flight validator (`GridSeriesValidator`) that verifies GRID Series State JSON exports before coaches import them into the browser War Room, wired into `.idea/runConfigurations/` and `.junie/guidelines.md`.
+
+---
+
+## Architecture
+
+```text
+  GRID Open Access GraphQL / JSON Drop / 12-Series Sample Corpus
+                              │
+                              ▼
+     ┌────────────────────────────────────────────────┐
+     │  companion-cli (Java 21 + Gradle 9.2.1 CLI)    │  ◄── Pre-flight JSON validation
+     └────────────────────────┬───────────────────────┘
+                              ▼
+     ┌────────────────────────────────────────────────┐
+     │  src/engine/gridAdapter.ts (Schema Validator)  │  ◄── Provenance tagging
+     └──────────┬─────────────────────────┬───────────┘
+                ▼                         ▼
+  ┌──────────────────────────┐ ┌──────────────────────────┐
+  │ macroScouting.ts         │ │ draftEngine.ts (< 15 ms) │
+  │ Blue/Red Δ · Gold Curve  │ │ 20-Step Riot Draft FSM   │
+  │ Rift Proximity Heatmap   │ │ Hard/Soft Fearless Bo5   │
+  │ Priority Ban Matrix      │ │ Pool Pinch Cliff Radar   │
+  └─────────────┬────────────┘ └────────────┬─────────────┘
+                └─────────────┬─────────────┘
+                              ▼
+     ┌────────────────────────────────────────────────┐
+     │  Zero-Dep War Room UI (ES2022 + SVG + Dialog)  │
+     │  + XSS-Safe Markdown / Printable HTML Exporter │
+     └────────────────────────────────────────────────┘
+```
 
 ---
 

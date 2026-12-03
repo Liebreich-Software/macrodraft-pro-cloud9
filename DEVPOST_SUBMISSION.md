@@ -4,6 +4,10 @@
 - **Primary Track:** Category 2 — *League of Legends: Macro Scouting & Draft Management System*
 - **Bonus Track:** *Best AI-Powered Workflow Story*
 - **License:** Apache-2.0
+- **Live Interactive Demo (GitHub Pages, Zero API Keys):** `https://liebreich-software.github.io/macrodraft-pro-cloud9/`
+- **Public GitHub Repository:** `https://github.com/Liebreich-Software/macrodraft-pro-cloud9`
+- **Bonus Workflow Story Document:** `https://github.com/Liebreich-Software/macrodraft-pro-cloud9/blob/main/JETBRAINS_WORKFLOW_STORY.md`
+- **Demo Video (YouTube, Public, `< 3:00` — Master `02:35` ready):** `[INSERT PUBLIC YOUTUBE URL]`
 
 ---
 
@@ -52,6 +56,12 @@ We built **MacroDraft Pro** to answer one question a Cloud9 head coach actually 
 ## Challenges We Ran Into
 - **Honest GRID Schema Compatibility Without Hardcoding Unverified Fields:** Official GRID Series State payloads expose core match/game/draft/team/player/objective fields while minute-by-minute positional/gold timelines live in derived event feeds. We solved this by cleanly isolating derived timeline fields under an optional `macroTelemetry` extension so minimal raw GRID Series State JSON payloads still ingest seamlessly with zero errors.
 - **Ban Phase 2 Intelligence:** Naive ban recommenders keep suggesting champions for lanes the opponent already locked in Pick Phase 1. We built role-closure filtering so Ban Phase 2 focuses strictly on the enemy's remaining open roles and Pinch Cliffs.
+
+---
+
+## Methodology & JetBrains Tooling (Required Submission Write-Up)
+- **Deterministic Coaching Methodology:** Rather than prompting an unconstrained LLM on stage (too slow and hallucination-prone under 30s timers), MacroDraft Pro computes a transparent 6-factor score in `< 15 ms`: `Opponent Threat`, `Matchup Counter Delta`, `Comp Synergy`, `Damage/Utility Balance`, `Pick-Phase-1 Flex Ambiguity`, and `Fearless Pool Pinch`. Every recommendation shows its exact point breakdown and provenance (`SYNTHETIC SAMPLE CORPUS` vs `IMPORTED GRID JSON` vs `LIVE GRID API`).
+- **JetBrains Tooling Integration:** Built as a polyglot TypeScript (`src/`) + Java 21 / Gradle 9.2.1 (`companion-cli/`) workspace with checked-in **IntelliJ IDEA / WebStorm** Run Configurations (`.idea/runConfigurations/`) and **JetBrains Junie** invariant guardrails (`.junie/guidelines.md`) enforcing zero data fabrication, official GRID schema fidelity, sub-100ms latency, Hard Fearless lockout correctness, and XSS-safe HTML exports. See [`JETBRAINS_WORKFLOW_STORY.md`](JETBRAINS_WORKFLOW_STORY.md) for the full workflow story.
 
 ---
 
