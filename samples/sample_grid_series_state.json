@@ -1,0 +1,1896 @@
+{
+  "data": {
+    "seriesState": {
+      "id": "sample-grid-2601",
+      "started": true,
+      "finished": true,
+      "format": "bo3",
+      "tournamentName": "LTA North Split 2 (Synthetic Sample)",
+      "patch": "25.S2.1",
+      "playedAt": "2026-09-12T20:00:00Z",
+      "dataOrigin": "synthetic-sample",
+      "teams": [
+        {
+          "id": "grid-team-tl",
+          "name": "Team Liquid Honda",
+          "score": 2,
+          "won": true
+        },
+        {
+          "id": "grid-team-c9",
+          "name": "Cloud9 Kia",
+          "score": 1,
+          "won": false
+        }
+      ],
+      "games": [
+        {
+          "id": "sample-grid-2601-g1",
+          "sequenceNumber": 1,
+          "finished": true,
+          "draftActions": [
+            {
+              "id": "sample-grid-2601-g1-da-1",
+              "type": "ban",
+              "sequenceNumber": 1,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-aurora",
+                "type": "character",
+                "name": "Aurora"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g1-da-2",
+              "type": "ban",
+              "sequenceNumber": 2,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-skarner",
+                "type": "character",
+                "name": "Skarner"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g1-da-3",
+              "type": "ban",
+              "sequenceNumber": 3,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-vi",
+                "type": "character",
+                "name": "Vi"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g1-da-4",
+              "type": "ban",
+              "sequenceNumber": 4,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-rumble",
+                "type": "character",
+                "name": "Rumble"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g1-da-5",
+              "type": "ban",
+              "sequenceNumber": 5,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-kalista",
+                "type": "character",
+                "name": "Kalista"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g1-da-6",
+              "type": "ban",
+              "sequenceNumber": 6,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-tristana",
+                "type": "character",
+                "name": "Tristana"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g1-da-7",
+              "type": "pick",
+              "sequenceNumber": 7,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-sejuani",
+                "type": "character",
+                "name": "Sejuani"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g1-da-8",
+              "type": "pick",
+              "sequenceNumber": 8,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-kaisa",
+                "type": "character",
+                "name": "Kai'Sa"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g1-da-9",
+              "type": "pick",
+              "sequenceNumber": 9,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-alistar",
+                "type": "character",
+                "name": "Alistar"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g1-da-10",
+              "type": "pick",
+              "sequenceNumber": 10,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-varus",
+                "type": "character",
+                "name": "Varus"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g1-da-11",
+              "type": "pick",
+              "sequenceNumber": 11,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-nautilus",
+                "type": "character",
+                "name": "Nautilus"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g1-da-12",
+              "type": "pick",
+              "sequenceNumber": 12,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-wukong",
+                "type": "character",
+                "name": "Wukong"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g1-da-13",
+              "type": "ban",
+              "sequenceNumber": 13,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-ksante",
+                "type": "character",
+                "name": "K'Sante"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g1-da-14",
+              "type": "ban",
+              "sequenceNumber": 14,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-rakan",
+                "type": "character",
+                "name": "Rakan"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g1-da-15",
+              "type": "ban",
+              "sequenceNumber": 15,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-rell",
+                "type": "character",
+                "name": "Rell"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g1-da-16",
+              "type": "ban",
+              "sequenceNumber": 16,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-yone",
+                "type": "character",
+                "name": "Yone"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g1-da-17",
+              "type": "pick",
+              "sequenceNumber": 17,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-orianna",
+                "type": "character",
+                "name": "Orianna"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g1-da-18",
+              "type": "pick",
+              "sequenceNumber": 18,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-corki",
+                "type": "character",
+                "name": "Corki"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g1-da-19",
+              "type": "pick",
+              "sequenceNumber": 19,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-renekton",
+                "type": "character",
+                "name": "Renekton"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g1-da-20",
+              "type": "pick",
+              "sequenceNumber": 20,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-gnar",
+                "type": "character",
+                "name": "Gnar"
+              }
+            }
+          ],
+          "teams": [
+            {
+              "id": "grid-team-tl",
+              "name": "Team Liquid Honda",
+              "side": "blue",
+              "won": true,
+              "score": 1,
+              "kills": 16,
+              "deaths": 8,
+              "netWorth": 61400,
+              "structuresDestroyed": {
+                "turrets": 9,
+                "inhibitors": 2
+              },
+              "objectives": [
+                {
+                  "type": "slayDragon",
+                  "completionCount": 3
+                },
+                {
+                  "type": "slayVoidgrub",
+                  "completionCount": 5
+                },
+                {
+                  "type": "slayRiftHerald",
+                  "completionCount": 1
+                },
+                {
+                  "type": "slayBaron",
+                  "completionCount": 1
+                },
+                {
+                  "type": "destroyTower",
+                  "completionCount": 9
+                }
+              ],
+              "players": [
+                {
+                  "id": "p-tl-top",
+                  "name": "Impact",
+                  "role": "TOP",
+                  "character": {
+                    "id": "champ-renekton",
+                    "name": "Renekton"
+                  },
+                  "kills": 3,
+                  "deaths": 2,
+                  "killAssistsGiven": 7,
+                  "netWorth": 12894,
+                  "money": 1547,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 252
+                    }
+                  ],
+                  "creepScore": 252,
+                  "visionScore": 28
+                },
+                {
+                  "id": "p-tl-jgl",
+                  "name": "UmTi",
+                  "role": "JGL",
+                  "character": {
+                    "id": "champ-sejuani",
+                    "name": "Sejuani"
+                  },
+                  "kills": 3,
+                  "deaths": 2,
+                  "killAssistsGiven": 10,
+                  "netWorth": 11052,
+                  "money": 1326,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 195
+                    }
+                  ],
+                  "creepScore": 195,
+                  "visionScore": 46
+                },
+                {
+                  "id": "p-tl-mid",
+                  "name": "APA",
+                  "role": "MID",
+                  "character": {
+                    "id": "champ-corki",
+                    "name": "Corki"
+                  },
+                  "kills": 4,
+                  "deaths": 1,
+                  "killAssistsGiven": 7,
+                  "netWorth": 14122,
+                  "money": 1695,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 267
+                    }
+                  ],
+                  "creepScore": 267,
+                  "visionScore": 34
+                },
+                {
+                  "id": "p-tl-bot",
+                  "name": "Yeon",
+                  "role": "BOT",
+                  "character": {
+                    "id": "champ-varus",
+                    "name": "Varus"
+                  },
+                  "kills": 6,
+                  "deaths": 1,
+                  "killAssistsGiven": 7,
+                  "netWorth": 15964,
+                  "money": 1916,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 282
+                    }
+                  ],
+                  "creepScore": 282,
+                  "visionScore": 32
+                },
+                {
+                  "id": "p-tl-sup",
+                  "name": "CoreJJ",
+                  "role": "SUP",
+                  "character": {
+                    "id": "champ-nautilus",
+                    "name": "Nautilus"
+                  },
+                  "kills": 1,
+                  "deaths": 2,
+                  "killAssistsGiven": 12,
+                  "netWorth": 7368,
+                  "money": 884,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 39
+                    }
+                  ],
+                  "creepScore": 39,
+                  "visionScore": 92
+                }
+              ]
+            },
+            {
+              "id": "grid-team-c9",
+              "name": "Cloud9 Kia",
+              "side": "red",
+              "won": false,
+              "score": 0,
+              "kills": 8,
+              "deaths": 16,
+              "netWorth": 53200,
+              "structuresDestroyed": {
+                "turrets": 3,
+                "inhibitors": 0
+              },
+              "objectives": [
+                {
+                  "type": "slayDragon",
+                  "completionCount": 1
+                },
+                {
+                  "type": "slayVoidgrub",
+                  "completionCount": 1
+                },
+                {
+                  "type": "slayRiftHerald",
+                  "completionCount": 0
+                },
+                {
+                  "type": "slayBaron",
+                  "completionCount": 0
+                },
+                {
+                  "type": "destroyTower",
+                  "completionCount": 3
+                }
+              ],
+              "players": [
+                {
+                  "id": "p-c9-top",
+                  "name": "Thanatos",
+                  "role": "TOP",
+                  "character": {
+                    "id": "champ-gnar",
+                    "name": "Gnar"
+                  },
+                  "kills": 1,
+                  "deaths": 4,
+                  "killAssistsGiven": 4,
+                  "netWorth": 11172,
+                  "money": 1341,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 252
+                    }
+                  ],
+                  "creepScore": 252,
+                  "visionScore": 28
+                },
+                {
+                  "id": "p-c9-jgl",
+                  "name": "Blaber",
+                  "role": "JGL",
+                  "character": {
+                    "id": "champ-wukong",
+                    "name": "Wukong"
+                  },
+                  "kills": 2,
+                  "deaths": 3,
+                  "killAssistsGiven": 5,
+                  "netWorth": 9576,
+                  "money": 1149,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 195
+                    }
+                  ],
+                  "creepScore": 195,
+                  "visionScore": 46
+                },
+                {
+                  "id": "p-c9-mid",
+                  "name": "Loki",
+                  "role": "MID",
+                  "character": {
+                    "id": "champ-orianna",
+                    "name": "Orianna"
+                  },
+                  "kills": 2,
+                  "deaths": 3,
+                  "killAssistsGiven": 4,
+                  "netWorth": 12236,
+                  "money": 1468,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 267
+                    }
+                  ],
+                  "creepScore": 267,
+                  "visionScore": 34
+                },
+                {
+                  "id": "p-c9-bot",
+                  "name": "Zven",
+                  "role": "BOT",
+                  "character": {
+                    "id": "champ-kaisa",
+                    "name": "Kai'Sa"
+                  },
+                  "kills": 2,
+                  "deaths": 2,
+                  "killAssistsGiven": 4,
+                  "netWorth": 13832,
+                  "money": 1660,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 282
+                    }
+                  ],
+                  "creepScore": 282,
+                  "visionScore": 32
+                },
+                {
+                  "id": "p-c9-sup",
+                  "name": "Vulcan",
+                  "role": "SUP",
+                  "character": {
+                    "id": "champ-alistar",
+                    "name": "Alistar"
+                  },
+                  "kills": 0,
+                  "deaths": 4,
+                  "killAssistsGiven": 6,
+                  "netWorth": 6384,
+                  "money": 766,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 39
+                    }
+                  ],
+                  "creepScore": 39,
+                  "visionScore": 92
+                }
+              ]
+            }
+          ],
+          "macroTelemetry": {
+            "durationMinutes": 30,
+            "blueGoldDiffAt10": 1250,
+            "blueGoldDiffAt15": 2900,
+            "blueGoldDiffAt20": 4800,
+            "blueGoldDiffEnd": 8200,
+            "firstBloodSide": "blue",
+            "firstTowerSide": "blue",
+            "firstDragonSide": "blue",
+            "dragonSoulSide": "none",
+            "objectiveSetupLeadSec": {
+              "blue": 56,
+              "red": 41
+            },
+            "visionScorePerMin": {
+              "blue": 4.1,
+              "red": 3.6
+            },
+            "jungleProximity": {
+              "blue": {
+                "topLane": 78,
+                "midLane": 66,
+                "botLane": 42,
+                "grubRiver": 89,
+                "drakeRiver": 51,
+                "enemyJungle": 68
+              },
+              "red": {
+                "topLane": 62,
+                "midLane": 68,
+                "botLane": 65,
+                "grubRiver": 68,
+                "drakeRiver": 67,
+                "enemyJungle": 61
+              }
+            }
+          }
+        },
+        {
+          "id": "sample-grid-2601-g2",
+          "sequenceNumber": 2,
+          "finished": true,
+          "draftActions": [
+            {
+              "id": "sample-grid-2601-g2-da-1",
+              "type": "ban",
+              "sequenceNumber": 1,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-skarner",
+                "type": "character",
+                "name": "Skarner"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g2-da-2",
+              "type": "ban",
+              "sequenceNumber": 2,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-aurora",
+                "type": "character",
+                "name": "Aurora"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g2-da-3",
+              "type": "ban",
+              "sequenceNumber": 3,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-corki",
+                "type": "character",
+                "name": "Corki"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g2-da-4",
+              "type": "ban",
+              "sequenceNumber": 4,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-kalista",
+                "type": "character",
+                "name": "Kalista"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g2-da-5",
+              "type": "ban",
+              "sequenceNumber": 5,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-tristana",
+                "type": "character",
+                "name": "Tristana"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g2-da-6",
+              "type": "ban",
+              "sequenceNumber": 6,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-vi",
+                "type": "character",
+                "name": "Vi"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g2-da-7",
+              "type": "pick",
+              "sequenceNumber": 7,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-xinzhao",
+                "type": "character",
+                "name": "Xin Zhao"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g2-da-8",
+              "type": "pick",
+              "sequenceNumber": 8,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-ezreal",
+                "type": "character",
+                "name": "Ezreal"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g2-da-9",
+              "type": "pick",
+              "sequenceNumber": 9,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-karma",
+                "type": "character",
+                "name": "Karma"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g2-da-10",
+              "type": "pick",
+              "sequenceNumber": 10,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-ashe",
+                "type": "character",
+                "name": "Ashe"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g2-da-11",
+              "type": "pick",
+              "sequenceNumber": 11,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-braum",
+                "type": "character",
+                "name": "Braum"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g2-da-12",
+              "type": "pick",
+              "sequenceNumber": 12,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-viego",
+                "type": "character",
+                "name": "Viego"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g2-da-13",
+              "type": "ban",
+              "sequenceNumber": 13,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-azir",
+                "type": "character",
+                "name": "Azir"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g2-da-14",
+              "type": "ban",
+              "sequenceNumber": 14,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-rumble",
+                "type": "character",
+                "name": "Rumble"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g2-da-15",
+              "type": "ban",
+              "sequenceNumber": 15,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-poppy",
+                "type": "character",
+                "name": "Poppy"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g2-da-16",
+              "type": "ban",
+              "sequenceNumber": 16,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-maokai",
+                "type": "character",
+                "name": "Maokai"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g2-da-17",
+              "type": "pick",
+              "sequenceNumber": 17,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-taliyah",
+                "type": "character",
+                "name": "Taliyah"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g2-da-18",
+              "type": "pick",
+              "sequenceNumber": 18,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-ahri",
+                "type": "character",
+                "name": "Ahri"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g2-da-19",
+              "type": "pick",
+              "sequenceNumber": 19,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-ksante",
+                "type": "character",
+                "name": "K'Sante"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g2-da-20",
+              "type": "pick",
+              "sequenceNumber": 20,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-ornn",
+                "type": "character",
+                "name": "Ornn"
+              }
+            }
+          ],
+          "teams": [
+            {
+              "id": "grid-team-c9",
+              "name": "Cloud9 Kia",
+              "side": "blue",
+              "won": true,
+              "score": 1,
+              "kills": 15,
+              "deaths": 11,
+              "netWorth": 66200,
+              "structuresDestroyed": {
+                "turrets": 9,
+                "inhibitors": 2
+              },
+              "objectives": [
+                {
+                  "type": "slayDragon",
+                  "completionCount": 4
+                },
+                {
+                  "type": "slayVoidgrub",
+                  "completionCount": 3
+                },
+                {
+                  "type": "slayRiftHerald",
+                  "completionCount": 1
+                },
+                {
+                  "type": "slayBaron",
+                  "completionCount": 1
+                },
+                {
+                  "type": "destroyTower",
+                  "completionCount": 9
+                }
+              ],
+              "players": [
+                {
+                  "id": "p-c9-top",
+                  "name": "Thanatos",
+                  "role": "TOP",
+                  "character": {
+                    "id": "champ-ksante",
+                    "name": "K'Sante"
+                  },
+                  "kills": 3,
+                  "deaths": 2,
+                  "killAssistsGiven": 7,
+                  "netWorth": 13902,
+                  "money": 1668,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 277
+                    }
+                  ],
+                  "creepScore": 277,
+                  "visionScore": 31
+                },
+                {
+                  "id": "p-c9-jgl",
+                  "name": "Blaber",
+                  "role": "JGL",
+                  "character": {
+                    "id": "champ-xinzhao",
+                    "name": "Xin Zhao"
+                  },
+                  "kills": 3,
+                  "deaths": 2,
+                  "killAssistsGiven": 9,
+                  "netWorth": 11916,
+                  "money": 1430,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 215
+                    }
+                  ],
+                  "creepScore": 215,
+                  "visionScore": 51
+                },
+                {
+                  "id": "p-c9-mid",
+                  "name": "Loki",
+                  "role": "MID",
+                  "character": {
+                    "id": "champ-ahri",
+                    "name": "Ahri"
+                  },
+                  "kills": 4,
+                  "deaths": 2,
+                  "killAssistsGiven": 7,
+                  "netWorth": 15226,
+                  "money": 1827,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 294
+                    }
+                  ],
+                  "creepScore": 294,
+                  "visionScore": 37
+                },
+                {
+                  "id": "p-c9-bot",
+                  "name": "Zven",
+                  "role": "BOT",
+                  "character": {
+                    "id": "champ-ashe",
+                    "name": "Ashe"
+                  },
+                  "kills": 5,
+                  "deaths": 2,
+                  "killAssistsGiven": 7,
+                  "netWorth": 17212,
+                  "money": 2065,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 310
+                    }
+                  ],
+                  "creepScore": 310,
+                  "visionScore": 35
+                },
+                {
+                  "id": "p-c9-sup",
+                  "name": "Vulcan",
+                  "role": "SUP",
+                  "character": {
+                    "id": "champ-braum",
+                    "name": "Braum"
+                  },
+                  "kills": 1,
+                  "deaths": 3,
+                  "killAssistsGiven": 12,
+                  "netWorth": 7944,
+                  "money": 953,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 43
+                    }
+                  ],
+                  "creepScore": 43,
+                  "visionScore": 101
+                }
+              ]
+            },
+            {
+              "id": "grid-team-tl",
+              "name": "Team Liquid Honda",
+              "side": "red",
+              "won": false,
+              "score": 0,
+              "kills": 11,
+              "deaths": 15,
+              "netWorth": 60100,
+              "structuresDestroyed": {
+                "turrets": 4,
+                "inhibitors": 0
+              },
+              "objectives": [
+                {
+                  "type": "slayDragon",
+                  "completionCount": 1
+                },
+                {
+                  "type": "slayVoidgrub",
+                  "completionCount": 3
+                },
+                {
+                  "type": "slayRiftHerald",
+                  "completionCount": 0
+                },
+                {
+                  "type": "slayBaron",
+                  "completionCount": 0
+                },
+                {
+                  "type": "destroyTower",
+                  "completionCount": 4
+                }
+              ],
+              "players": [
+                {
+                  "id": "p-tl-top",
+                  "name": "Impact",
+                  "role": "TOP",
+                  "character": {
+                    "id": "champ-ornn",
+                    "name": "Ornn"
+                  },
+                  "kills": 2,
+                  "deaths": 3,
+                  "killAssistsGiven": 5,
+                  "netWorth": 12621,
+                  "money": 1515,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 277
+                    }
+                  ],
+                  "creepScore": 277,
+                  "visionScore": 31
+                },
+                {
+                  "id": "p-tl-jgl",
+                  "name": "UmTi",
+                  "role": "JGL",
+                  "character": {
+                    "id": "champ-viego",
+                    "name": "Viego"
+                  },
+                  "kills": 2,
+                  "deaths": 3,
+                  "killAssistsGiven": 7,
+                  "netWorth": 10818,
+                  "money": 1298,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 215
+                    }
+                  ],
+                  "creepScore": 215,
+                  "visionScore": 51
+                },
+                {
+                  "id": "p-tl-mid",
+                  "name": "APA",
+                  "role": "MID",
+                  "character": {
+                    "id": "champ-taliyah",
+                    "name": "Taliyah"
+                  },
+                  "kills": 3,
+                  "deaths": 3,
+                  "killAssistsGiven": 5,
+                  "netWorth": 13823,
+                  "money": 1659,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 294
+                    }
+                  ],
+                  "creepScore": 294,
+                  "visionScore": 37
+                },
+                {
+                  "id": "p-tl-bot",
+                  "name": "Yeon",
+                  "role": "BOT",
+                  "character": {
+                    "id": "champ-ezreal",
+                    "name": "Ezreal"
+                  },
+                  "kills": 3,
+                  "deaths": 2,
+                  "killAssistsGiven": 5,
+                  "netWorth": 15626,
+                  "money": 1875,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 310
+                    }
+                  ],
+                  "creepScore": 310,
+                  "visionScore": 35
+                },
+                {
+                  "id": "p-tl-sup",
+                  "name": "CoreJJ",
+                  "role": "SUP",
+                  "character": {
+                    "id": "champ-karma",
+                    "name": "Karma"
+                  },
+                  "kills": 1,
+                  "deaths": 4,
+                  "killAssistsGiven": 9,
+                  "netWorth": 7212,
+                  "money": 865,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 43
+                    }
+                  ],
+                  "creepScore": 43,
+                  "visionScore": 101
+                }
+              ]
+            }
+          ],
+          "macroTelemetry": {
+            "durationMinutes": 33,
+            "blueGoldDiffAt10": 600,
+            "blueGoldDiffAt15": 1450,
+            "blueGoldDiffAt20": 3100,
+            "blueGoldDiffEnd": 6100,
+            "firstBloodSide": "blue",
+            "firstTowerSide": "blue",
+            "firstDragonSide": "blue",
+            "dragonSoulSide": "blue",
+            "objectiveSetupLeadSec": {
+              "blue": 48,
+              "red": 51
+            },
+            "visionScorePerMin": {
+              "blue": 3.9,
+              "red": 3.8
+            },
+            "jungleProximity": {
+              "blue": {
+                "topLane": 62,
+                "midLane": 68,
+                "botLane": 65,
+                "grubRiver": 68,
+                "drakeRiver": 67,
+                "enemyJungle": 61
+              },
+              "red": {
+                "topLane": 78,
+                "midLane": 66,
+                "botLane": 42,
+                "grubRiver": 89,
+                "drakeRiver": 51,
+                "enemyJungle": 68
+              }
+            }
+          }
+        },
+        {
+          "id": "sample-grid-2601-g3",
+          "sequenceNumber": 3,
+          "finished": true,
+          "draftActions": [
+            {
+              "id": "sample-grid-2601-g3-da-1",
+              "type": "ban",
+              "sequenceNumber": 1,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-aurora",
+                "type": "character",
+                "name": "Aurora"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g3-da-2",
+              "type": "ban",
+              "sequenceNumber": 2,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-skarner",
+                "type": "character",
+                "name": "Skarner"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g3-da-3",
+              "type": "ban",
+              "sequenceNumber": 3,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-kalista",
+                "type": "character",
+                "name": "Kalista"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g3-da-4",
+              "type": "ban",
+              "sequenceNumber": 4,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-rumble",
+                "type": "character",
+                "name": "Rumble"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g3-da-5",
+              "type": "ban",
+              "sequenceNumber": 5,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-ksante",
+                "type": "character",
+                "name": "K'Sante"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g3-da-6",
+              "type": "ban",
+              "sequenceNumber": 6,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-tristana",
+                "type": "character",
+                "name": "Tristana"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g3-da-7",
+              "type": "pick",
+              "sequenceNumber": 7,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-poppy",
+                "type": "character",
+                "name": "Poppy"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g3-da-8",
+              "type": "pick",
+              "sequenceNumber": 8,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-jinx",
+                "type": "character",
+                "name": "Jinx"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g3-da-9",
+              "type": "pick",
+              "sequenceNumber": 9,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-renataglasc",
+                "type": "character",
+                "name": "Renata Glasc"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g3-da-10",
+              "type": "pick",
+              "sequenceNumber": 10,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-jhin",
+                "type": "character",
+                "name": "Jhin"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g3-da-11",
+              "type": "pick",
+              "sequenceNumber": 11,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-leona",
+                "type": "character",
+                "name": "Leona"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g3-da-12",
+              "type": "pick",
+              "sequenceNumber": 12,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-jarvaniv",
+                "type": "character",
+                "name": "Jarvan IV"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g3-da-13",
+              "type": "ban",
+              "sequenceNumber": 13,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-maokai",
+                "type": "character",
+                "name": "Maokai"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g3-da-14",
+              "type": "ban",
+              "sequenceNumber": 14,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-xinzhao",
+                "type": "character",
+                "name": "Xin Zhao"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g3-da-15",
+              "type": "ban",
+              "sequenceNumber": 15,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-rell",
+                "type": "character",
+                "name": "Rell"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g3-da-16",
+              "type": "ban",
+              "sequenceNumber": 16,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-xayah",
+                "type": "character",
+                "name": "Xayah"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g3-da-17",
+              "type": "pick",
+              "sequenceNumber": 17,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-sylas",
+                "type": "character",
+                "name": "Sylas"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g3-da-18",
+              "type": "pick",
+              "sequenceNumber": 18,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-azir",
+                "type": "character",
+                "name": "Azir"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g3-da-19",
+              "type": "pick",
+              "sequenceNumber": 19,
+              "drafter": {
+                "id": "grid-team-tl",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-jax",
+                "type": "character",
+                "name": "Jax"
+              }
+            },
+            {
+              "id": "sample-grid-2601-g3-da-20",
+              "type": "pick",
+              "sequenceNumber": 20,
+              "drafter": {
+                "id": "grid-team-c9",
+                "type": "team"
+              },
+              "draftable": {
+                "id": "champ-ambessa",
+                "type": "character",
+                "name": "Ambessa"
+              }
+            }
+          ],
+          "teams": [
+            {
+              "id": "grid-team-tl",
+              "name": "Team Liquid Honda",
+              "side": "blue",
+              "won": true,
+              "score": 1,
+              "kills": 18,
+              "deaths": 9,
+              "netWorth": 60500,
+              "structuresDestroyed": {
+                "turrets": 10,
+                "inhibitors": 2
+              },
+              "objectives": [
+                {
+                  "type": "slayDragon",
+                  "completionCount": 3
+                },
+                {
+                  "type": "slayVoidgrub",
+                  "completionCount": 6
+                },
+                {
+                  "type": "slayRiftHerald",
+                  "completionCount": 1
+                },
+                {
+                  "type": "slayBaron",
+                  "completionCount": 1
+                },
+                {
+                  "type": "destroyTower",
+                  "completionCount": 10
+                }
+              ],
+              "players": [
+                {
+                  "id": "p-tl-top",
+                  "name": "Impact",
+                  "role": "TOP",
+                  "character": {
+                    "id": "champ-jax",
+                    "name": "Jax"
+                  },
+                  "kills": 3,
+                  "deaths": 2,
+                  "killAssistsGiven": 8,
+                  "netWorth": 12705,
+                  "money": 1525,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 244
+                    }
+                  ],
+                  "creepScore": 244,
+                  "visionScore": 27
+                },
+                {
+                  "id": "p-tl-jgl",
+                  "name": "UmTi",
+                  "role": "JGL",
+                  "character": {
+                    "id": "champ-poppy",
+                    "name": "Poppy"
+                  },
+                  "kills": 4,
+                  "deaths": 2,
+                  "killAssistsGiven": 11,
+                  "netWorth": 10890,
+                  "money": 1307,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 189
+                    }
+                  ],
+                  "creepScore": 189,
+                  "visionScore": 44
+                },
+                {
+                  "id": "p-tl-mid",
+                  "name": "APA",
+                  "role": "MID",
+                  "character": {
+                    "id": "champ-azir",
+                    "name": "Azir"
+                  },
+                  "kills": 5,
+                  "deaths": 2,
+                  "killAssistsGiven": 8,
+                  "netWorth": 13915,
+                  "money": 1670,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 258
+                    }
+                  ],
+                  "creepScore": 258,
+                  "visionScore": 33
+                },
+                {
+                  "id": "p-tl-bot",
+                  "name": "Yeon",
+                  "role": "BOT",
+                  "character": {
+                    "id": "champ-jhin",
+                    "name": "Jhin"
+                  },
+                  "kills": 6,
+                  "deaths": 1,
+                  "killAssistsGiven": 8,
+                  "netWorth": 15730,
+                  "money": 1888,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 273
+                    }
+                  ],
+                  "creepScore": 273,
+                  "visionScore": 31
+                },
+                {
+                  "id": "p-tl-sup",
+                  "name": "CoreJJ",
+                  "role": "SUP",
+                  "character": {
+                    "id": "champ-leona",
+                    "name": "Leona"
+                  },
+                  "kills": 1,
+                  "deaths": 2,
+                  "killAssistsGiven": 14,
+                  "netWorth": 7260,
+                  "money": 871,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 38
+                    }
+                  ],
+                  "creepScore": 38,
+                  "visionScore": 89
+                }
+              ]
+            },
+            {
+              "id": "grid-team-c9",
+              "name": "Cloud9 Kia",
+              "side": "red",
+              "won": false,
+              "score": 0,
+              "kills": 9,
+              "deaths": 18,
+              "netWorth": 52100,
+              "structuresDestroyed": {
+                "turrets": 2,
+                "inhibitors": 0
+              },
+              "objectives": [
+                {
+                  "type": "slayDragon",
+                  "completionCount": 1
+                },
+                {
+                  "type": "slayVoidgrub",
+                  "completionCount": 0
+                },
+                {
+                  "type": "slayRiftHerald",
+                  "completionCount": 0
+                },
+                {
+                  "type": "slayBaron",
+                  "completionCount": 0
+                },
+                {
+                  "type": "destroyTower",
+                  "completionCount": 2
+                }
+              ],
+              "players": [
+                {
+                  "id": "p-c9-top",
+                  "name": "Thanatos",
+                  "role": "TOP",
+                  "character": {
+                    "id": "champ-ambessa",
+                    "name": "Ambessa"
+                  },
+                  "kills": 2,
+                  "deaths": 4,
+                  "killAssistsGiven": 4,
+                  "netWorth": 10941,
+                  "money": 1313,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 244
+                    }
+                  ],
+                  "creepScore": 244,
+                  "visionScore": 27
+                },
+                {
+                  "id": "p-c9-jgl",
+                  "name": "Blaber",
+                  "role": "JGL",
+                  "character": {
+                    "id": "champ-jarvaniv",
+                    "name": "Jarvan IV"
+                  },
+                  "kills": 2,
+                  "deaths": 4,
+                  "killAssistsGiven": 6,
+                  "netWorth": 9378,
+                  "money": 1125,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 189
+                    }
+                  ],
+                  "creepScore": 189,
+                  "visionScore": 44
+                },
+                {
+                  "id": "p-c9-mid",
+                  "name": "Loki",
+                  "role": "MID",
+                  "character": {
+                    "id": "champ-sylas",
+                    "name": "Sylas"
+                  },
+                  "kills": 2,
+                  "deaths": 3,
+                  "killAssistsGiven": 4,
+                  "netWorth": 11983,
+                  "money": 1438,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 258
+                    }
+                  ],
+                  "creepScore": 258,
+                  "visionScore": 33
+                },
+                {
+                  "id": "p-c9-bot",
+                  "name": "Zven",
+                  "role": "BOT",
+                  "character": {
+                    "id": "champ-jinx",
+                    "name": "Jinx"
+                  },
+                  "kills": 3,
+                  "deaths": 3,
+                  "killAssistsGiven": 4,
+                  "netWorth": 13546,
+                  "money": 1626,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 273
+                    }
+                  ],
+                  "creepScore": 273,
+                  "visionScore": 31
+                },
+                {
+                  "id": "p-c9-sup",
+                  "name": "Vulcan",
+                  "role": "SUP",
+                  "character": {
+                    "id": "champ-renataglasc",
+                    "name": "Renata Glasc"
+                  },
+                  "kills": 1,
+                  "deaths": 5,
+                  "killAssistsGiven": 7,
+                  "netWorth": 6252,
+                  "money": 750,
+                  "unitKills": [
+                    {
+                      "unitName": "minion",
+                      "count": 38
+                    }
+                  ],
+                  "creepScore": 38,
+                  "visionScore": 89
+                }
+              ]
+            }
+          ],
+          "macroTelemetry": {
+            "durationMinutes": 29,
+            "blueGoldDiffAt10": 1480,
+            "blueGoldDiffAt15": 3200,
+            "blueGoldDiffAt20": 5600,
+            "blueGoldDiffEnd": 8400,
+            "firstBloodSide": "blue",
+            "firstTowerSide": "blue",
+            "firstDragonSide": "blue",
+            "dragonSoulSide": "none",
+            "objectiveSetupLeadSec": {
+              "blue": 58,
+              "red": 39
+            },
+            "visionScorePerMin": {
+              "blue": 4.2,
+              "red": 3.5
+            },
+            "jungleProximity": {
+              "blue": {
+                "topLane": 78,
+                "midLane": 66,
+                "botLane": 42,
+                "grubRiver": 89,
+                "drakeRiver": 51,
+                "enemyJungle": 68
+              },
+              "red": {
+                "topLane": 62,
+                "midLane": 68,
+                "botLane": 65,
+                "grubRiver": 68,
+                "drakeRiver": 67,
+                "enemyJungle": 61
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

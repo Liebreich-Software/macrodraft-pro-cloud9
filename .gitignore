@@ -1,0 +1,7 @@
+node_modules/
+dist/
+companion-cli/.gradle/
+companion-cli/build/
+.DS_Store
+*.log
+.env

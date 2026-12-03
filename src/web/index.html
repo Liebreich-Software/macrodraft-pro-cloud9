@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MacroDraft Pro — Cloud9 LoL Macro Scouting &amp; Fearless Draft Copilot</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2300AEEF'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='sans-serif' font-weight='900' font-size='15' fill='%2304101C'%3EM9%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-wrap">
+      <div class="brand-mark" aria-hidden="true">M9</div>
+      <div>
+        <h1 class="brand-title">MacroDraft Pro</h1>
+        <div class="brand-sub">Cloud9 LoL Macro Scouting &amp; Fearless Draft Copilot</div>
+      </div>
+    </div>
+
+    <div class="controls-bar">
+      <div class="control-group">
+        <label for="opponentSelect">Opponent</label>
+        <select id="opponentSelect" aria-label="Select opponent team"></select>
+      </div>
+      <div class="control-group">
+        <label for="ourSideSelect">Our Side</label>
+        <select id="ourSideSelect" aria-label="Select our draft side">
+          <option value="blue">Blue Side (B1)</option>
+          <option value="red">Red Side (R5)</option>
+        </select>
+      </div>
+      <div class="control-group">
+        <label for="fearlessModeSelect">Rules</label>
+        <select id="fearlessModeSelect" aria-label="Select Fearless draft rules">
+          <option value="hard">Hard Fearless (Bo5)</option>
+          <option value="soft">Soft Fearless (Bo5)</option>
+          <option value="standard">Standard Draft</option>
+        </select>
+      </div>
+      <span id="dataOriginPill" class="origin-pill">SYNTHETIC SAMPLE CORPUS</span>
+      <button id="openExportBtn" class="btn btn-primary" type="button">Export Dossier</button>
+    </div>
+  </header>
+
+  <nav class="tabs-nav" role="tablist" aria-label="Coaching workspaces">
+    <button class="tab-btn" role="tab" id="tab-draft" aria-selected="true" aria-controls="panel-draft" data-tab="draft" type="button">
+      1. Live Fearless Draft War Room
+    </button>
+    <button class="tab-btn" role="tab" id="tab-scouting" aria-selected="false" aria-controls="panel-scouting" data-tab="scouting" type="button">
+      2. Opponent Macro Scouting
+    </button>
+    <button class="tab-btn" role="tab" id="tab-fearless" aria-selected="false" aria-controls="panel-fearless" data-tab="fearless" type="button">
+      3. Fearless Series &amp; Pool Pinch Matrix
+    </button>
+    <button class="tab-btn" role="tab" id="tab-grid" aria-selected="false" aria-controls="panel-grid" data-tab="grid" type="button">
+      4. GRID Data Hub &amp; Live API
+    </button>
+  </nav>
+
+  <main class="main-shell">
+    <section id="panel-draft" class="tab-panel" role="tabpanel" aria-labelledby="tab-draft"></section>
+    <section id="panel-scouting" class="tab-panel" role="tabpanel" aria-labelledby="tab-scouting" hidden></section>
+    <section id="panel-fearless" class="tab-panel" role="tabpanel" aria-labelledby="tab-fearless" hidden></section>
+    <section id="panel-grid" class="tab-panel" role="tabpanel" aria-labelledby="tab-grid" hidden></section>
+  </main>
+
+  <!-- Export Coach Match-Prep Dossier Modal -->
+  <dialog id="exportDialog" class="modal" aria-labelledby="exportDialogTitle">
+    <div class="modal-head">
+      <h2 id="exportDialogTitle" style="margin:0;font-size:16px;">Export Stage Coach Match-Prep Dossier</h2>
+      <button id="closeExportBtn" class="btn btn-sm" type="button">Close</button>
+    </div>
+    <div class="modal-body">
+      <p style="margin-block-start:0;font-size:12.5px;color:var(--text-2);">
+        Deterministic Markdown &amp; printable HTML briefing combining Opponent Macro Scouting, Priority Ban Plan, Fearless Lockouts, and Live Draft Win Conditions.
+      </p>
+      <pre id="exportPreview" class="code-box"></pre>
+      <div id="exportStatus" class="status-banner ok" hidden></div>
+    </div>
+    <div class="modal-foot">
+      <button id="copyMarkdownBtn" class="btn" type="button">Copy Markdown</button>
+      <button id="downloadMarkdownBtn" class="btn" type="button">Download .md</button>
+      <button id="downloadHtmlBtn" class="btn btn-primary" type="button">Download Printable .html</button>
+    </div>
+  </dialog>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

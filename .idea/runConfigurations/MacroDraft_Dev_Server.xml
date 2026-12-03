@@ -1,0 +1,5 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="MacroDraft: Dev Server (4173)" type="NodeJSConfigurationType" path-to-js-file="scripts/serve.mjs" working-dir="$PROJECT_DIR$">
+    <method v="2" />
+  </configuration>
+</component>
